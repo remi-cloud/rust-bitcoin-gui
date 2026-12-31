@@ -1,0 +1,6 @@
+# Prevent committing secrets and local databases
+.env
+*.key
+master.key
+*.pem
+*.db
